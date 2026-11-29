@@ -46,9 +46,9 @@
       "timestamp": "2026-11-29T11:32:18.746550"
     },
     "Ivano-Frankivsk": {
-      "profile": "harsh",
+      "profile": "bad",
       "user": "taras.stomin@bolt.eu",
-      "timestamp": "2026-11-29T12:58:16.700776"
+      "timestamp": "2026-11-29T14:40:25.649809"
     },
     "Chernivtsi": {
       "profile": "good",
@@ -187,8 +187,14 @@
     }
   },
   "team": [],
-  "last_updated": "2026-11-29T14:39:00.243427",
+  "last_updated": "2026-11-29T14:40:25.649809",
   "history": [
+    {
+      "city": "Ivano-Frankivsk",
+      "profile": "bad",
+      "user": "taras.stomin@bolt.eu",
+      "timestamp": "2026-11-29T14:40:25.649809"
+    },
     {
       "city": "Chernihiv",
       "profile": "good",
@@ -1982,12 +1988,6 @@
       "profile": "good",
       "user": "taras.stomin@bolt.eu",
       "timestamp": "2026-11-20T19:41:44.052158"
-    },
-    {
-      "city": "Ivano-Frankivsk",
-      "profile": "bad",
-      "user": "nataliia.malakova@bolt.eu",
-      "timestamp": "2026-11-20T18:23:23.777558"
     }
   ],
   "distances": {
