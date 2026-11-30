@@ -116,9 +116,9 @@
       "timestamp": "2026-11-30T13:07:24.931670"
     },
     "Lutsk": {
-      "profile": "good",
+      "profile": "bad",
       "user": "taras.stomin@bolt.eu",
-      "timestamp": "2026-11-27T20:41:31.938683"
+      "timestamp": "2026-11-30T15:31:06.468886"
     },
     "Kropyvnytskyi": {
       "profile": "good",
@@ -187,8 +187,14 @@
     }
   },
   "team": [],
-  "last_updated": "2026-11-30T15:30:40.511988",
+  "last_updated": "2026-11-30T15:31:06.468886",
   "history": [
+    {
+      "city": "Lutsk",
+      "profile": "bad",
+      "user": "taras.stomin@bolt.eu",
+      "timestamp": "2026-11-30T15:31:06.468886"
+    },
     {
       "city": "Kharkiv",
       "profile": "harsh",
@@ -1982,12 +1988,6 @@
       "profile": "good",
       "user": "anna.tiurina@bolt.eu",
       "timestamp": "2026-11-24T10:54:37.126488"
-    },
-    {
-      "city": "Lviv",
-      "profile": "harsh",
-      "user": "nataliia.malakova@bolt.eu",
-      "timestamp": "2026-11-24T11:31:12.311462"
     }
   ],
   "distances": {
