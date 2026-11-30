@@ -76,9 +76,9 @@
       "timestamp": "2026-11-30T10:07:55.624706"
     },
     "Rivne": {
-      "profile": "bad",
+      "profile": "good",
       "user": "taras.stomin@bolt.eu",
-      "timestamp": "2026-11-30T14:52:35.502439"
+      "timestamp": "2026-11-30T15:36:04.978473"
     },
     "Uzhhorod": {
       "profile": "harsh",
@@ -187,8 +187,14 @@
     }
   },
   "team": [],
-  "last_updated": "2026-11-30T15:31:06.468886",
+  "last_updated": "2026-11-30T15:36:04.978473",
   "history": [
+    {
+      "city": "Rivne",
+      "profile": "good",
+      "user": "taras.stomin@bolt.eu",
+      "timestamp": "2026-11-30T15:36:04.978473"
+    },
     {
       "city": "Lutsk",
       "profile": "bad",
@@ -1982,12 +1988,6 @@
       "profile": "good",
       "user": "anna.tiurina@bolt.eu",
       "timestamp": "2026-11-24T10:55:03.155313"
-    },
-    {
-      "city": "Dnipro",
-      "profile": "good",
-      "user": "anna.tiurina@bolt.eu",
-      "timestamp": "2026-11-24T10:54:37.126488"
     }
   ],
   "distances": {
