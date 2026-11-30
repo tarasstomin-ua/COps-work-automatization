@@ -187,8 +187,14 @@
     }
   },
   "team": [],
-  "last_updated": "2026-11-30T11:34:36.708968",
+  "last_updated": "2026-11-30T11:44:00.708247",
   "history": [
+    {
+      "city": "Lviv",
+      "action": "distance:regular",
+      "user": "nataliia.malakova@bolt.eu",
+      "timestamp": "2026-11-30T11:44:00.708247"
+    },
     {
       "city": "Lviv",
       "profile": "good",
@@ -1982,12 +1988,6 @@
       "profile": "harsh",
       "user": "anna.tiurina@bolt.eu",
       "timestamp": "2026-11-23T15:29:15.883462"
-    },
-    {
-      "city": "Mykolaiv",
-      "profile": "harsh",
-      "user": "anna.tiurina@bolt.eu",
-      "timestamp": "2026-11-23T13:25:59.520999"
     }
   ],
   "distances": {
@@ -2012,9 +2012,9 @@
       "timestamp": "2026-11-02T17:08:22.780831"
     },
     "Lviv": {
-      "mode": "air_alarm",
+      "mode": "regular",
       "user": "nataliia.malakova@bolt.eu",
-      "timestamp": "2026-11-30T11:33:34.005015"
+      "timestamp": "2026-11-30T11:44:00.708247"
     },
     "Odesa": {
       "mode": "regular",
