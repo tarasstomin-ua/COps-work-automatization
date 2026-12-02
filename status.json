@@ -51,9 +51,9 @@
       "timestamp": "2026-12-02T09:58:47.240842"
     },
     "Chernivtsi": {
-      "profile": "harsh",
+      "profile": "good",
       "user": "taras.stomin@bolt.eu",
-      "timestamp": "2026-12-01T11:17:11.595018"
+      "timestamp": "2026-12-02T10:00:20.228663"
     },
     "Irpin": {
       "profile": "harsh",
@@ -187,8 +187,14 @@
     }
   },
   "team": [],
-  "last_updated": "2026-12-02T10:00:05.226905",
+  "last_updated": "2026-12-02T10:00:20.228663",
   "history": [
+    {
+      "city": "Chernivtsi",
+      "profile": "good",
+      "user": "taras.stomin@bolt.eu",
+      "timestamp": "2026-12-02T10:00:20.228663"
+    },
     {
       "city": "Boryspil",
       "profile": "good",
@@ -1982,12 +1988,6 @@
       "profile": "good",
       "user": "taras.stomin@bolt.eu",
       "timestamp": "2026-11-25T13:48:24.977284"
-    },
-    {
-      "city": "Lutsk",
-      "profile": "bad",
-      "user": "taras.stomin@bolt.eu",
-      "timestamp": "2026-11-25T13:21:58.773418"
     }
   ],
   "distances": {
