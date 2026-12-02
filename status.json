@@ -156,9 +156,9 @@
       "timestamp": "2026-12-02T14:18:31.602258"
     },
     "Vyshhorod": {
-      "profile": "good",
+      "profile": "harsh",
       "user": "taras.stomin@bolt.eu",
-      "timestamp": "2026-12-02T14:30:10.026597"
+      "timestamp": "2026-12-02T15:35:57.906675"
     },
     "Drohobych": {
       "profile": "good",
@@ -187,8 +187,14 @@
     }
   },
   "team": [],
-  "last_updated": "2026-12-02T15:33:22.732044",
+  "last_updated": "2026-12-02T15:35:57.906675",
   "history": [
+    {
+      "city": "Vyshhorod",
+      "profile": "harsh",
+      "user": "taras.stomin@bolt.eu",
+      "timestamp": "2026-12-02T15:35:57.906675"
+    },
     {
       "city": "Chernivtsi",
       "profile": "good",
@@ -1982,12 +1988,6 @@
       "profile": "harsh",
       "user": "nataliia.malakova@bolt.eu",
       "timestamp": "2026-11-27T10:12:41.874908"
-    },
-    {
-      "city": "Lviv",
-      "profile": "bad",
-      "user": "nataliia.malakova@bolt.eu",
-      "timestamp": "2026-11-27T09:59:39.855913"
     }
   ],
   "distances": {
