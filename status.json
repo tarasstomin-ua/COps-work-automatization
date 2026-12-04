@@ -2,8 +2,8 @@
   "cities": {
     "Kyiv": {
       "profile": "bad",
-      "user": "nataliia.malakova@bolt.eu",
-      "timestamp": "2026-12-04T12:43:13.838827"
+      "user": "taras.stomin@bolt.eu",
+      "timestamp": "2026-12-04T13:53:14.060851"
     },
     "Dnipro": {
       "profile": "good",
@@ -187,8 +187,14 @@
     }
   },
   "team": [],
-  "last_updated": "2026-12-04T13:53:00.406773",
+  "last_updated": "2026-12-04T13:53:14.060851",
   "history": [
+    {
+      "city": "Kyiv",
+      "profile": "bad",
+      "user": "taras.stomin@bolt.eu",
+      "timestamp": "2026-12-04T13:53:14.060851"
+    },
     {
       "city": "Dnipro",
       "profile": "good",
@@ -1982,12 +1988,6 @@
       "profile": "harsh",
       "user": "taras.stomin@bolt.eu",
       "timestamp": "2026-11-29T12:58:29.929097"
-    },
-    {
-      "city": "Ivano-Frankivsk",
-      "profile": "harsh",
-      "user": "taras.stomin@bolt.eu",
-      "timestamp": "2026-11-29T12:58:16.700776"
     }
   ],
   "distances": {
