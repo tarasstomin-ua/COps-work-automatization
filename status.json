@@ -116,9 +116,9 @@
       "timestamp": "2026-12-04T10:34:32.514387"
     },
     "Lutsk": {
-      "profile": "harsh",
+      "profile": "bad",
       "user": "nataliia.malakova@bolt.eu",
-      "timestamp": "2026-12-03T17:14:31.309192"
+      "timestamp": "2026-12-04T10:34:35.975021"
     },
     "Kropyvnytskyi": {
       "profile": "good",
@@ -187,8 +187,14 @@
     }
   },
   "team": [],
-  "last_updated": "2026-12-04T10:34:32.514387",
+  "last_updated": "2026-12-04T10:34:35.975021",
   "history": [
+    {
+      "city": "Lutsk",
+      "profile": "bad",
+      "user": "nataliia.malakova@bolt.eu",
+      "timestamp": "2026-12-04T10:34:35.975021"
+    },
     {
       "city": "Ternopil",
       "profile": "good",
@@ -1982,12 +1988,6 @@
       "profile": "harsh",
       "user": "taras.stomin@bolt.eu",
       "timestamp": "2026-11-28T21:13:34.093983"
-    },
-    {
-      "city": "Chernihiv",
-      "profile": "harsh",
-      "user": "taras.stomin@bolt.eu",
-      "timestamp": "2026-11-28T21:12:57.575860"
     }
   ],
   "distances": {
