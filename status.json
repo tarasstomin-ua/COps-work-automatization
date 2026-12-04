@@ -66,9 +66,9 @@
       "timestamp": "2026-12-01T19:26:36.284707"
     },
     "Bila Tserkva": {
-      "profile": "bad",
+      "profile": "good",
       "user": "taras.stomin@bolt.eu",
-      "timestamp": "2026-12-03T17:32:34.976447"
+      "timestamp": "2026-12-04T13:54:45.357870"
     },
     "Khmelnytskyi": {
       "profile": "harsh",
@@ -187,8 +187,14 @@
     }
   },
   "team": [],
-  "last_updated": "2026-12-04T13:54:40.319749",
+  "last_updated": "2026-12-04T13:54:45.357870",
   "history": [
+    {
+      "city": "Bila Tserkva",
+      "profile": "good",
+      "user": "taras.stomin@bolt.eu",
+      "timestamp": "2026-12-04T13:54:45.357870"
+    },
     {
       "city": "Kremenchuk",
       "profile": "good",
@@ -1982,12 +1988,6 @@
       "profile": "good",
       "user": "taras.stomin@bolt.eu",
       "timestamp": "2026-11-29T13:01:14.973747"
-    },
-    {
-      "city": "Zhytomyr",
-      "profile": "harsh",
-      "user": "taras.stomin@bolt.eu",
-      "timestamp": "2026-11-29T13:01:10.451117"
     }
   ],
   "distances": {
