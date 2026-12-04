@@ -71,9 +71,9 @@
       "timestamp": "2026-12-04T13:54:45.357870"
     },
     "Khmelnytskyi": {
-      "profile": "good",
+      "profile": "harsh",
       "user": "taras.stomin@bolt.eu",
-      "timestamp": "2026-12-04T13:55:03.925279"
+      "timestamp": "2026-12-04T19:19:13.455567"
     },
     "Rivne": {
       "profile": "bad",
@@ -187,8 +187,14 @@
     }
   },
   "team": [],
-  "last_updated": "2026-12-04T19:19:04.572940",
+  "last_updated": "2026-12-04T19:19:13.455567",
   "history": [
+    {
+      "city": "Khmelnytskyi",
+      "profile": "harsh",
+      "user": "taras.stomin@bolt.eu",
+      "timestamp": "2026-12-04T19:19:13.455567"
+    },
     {
       "city": "Kharkiv",
       "profile": "bad",
@@ -1982,12 +1988,6 @@
       "profile": "good",
       "user": "taras.stomin@bolt.eu",
       "timestamp": "2026-11-29T20:01:45.874442"
-    },
-    {
-      "city": "Kyiv",
-      "profile": "good",
-      "user": "taras.stomin@bolt.eu",
-      "timestamp": "2026-11-29T20:01:08.881823"
     }
   ],
   "distances": {
