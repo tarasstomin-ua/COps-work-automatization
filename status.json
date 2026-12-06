@@ -121,9 +121,9 @@
       "timestamp": "2026-12-05T12:21:07.266417"
     },
     "Kropyvnytskyi": {
-      "profile": "harsh",
+      "profile": "bad",
       "user": "taras.stomin@bolt.eu",
-      "timestamp": "2026-12-06T10:34:47.156199"
+      "timestamp": "2026-12-06T11:50:46.893106"
     },
     "Kremenchuk": {
       "profile": "good",
@@ -187,8 +187,14 @@
     }
   },
   "team": [],
-  "last_updated": "2026-12-06T11:50:32.028423",
+  "last_updated": "2026-12-06T11:50:46.893106",
   "history": [
+    {
+      "city": "Kropyvnytskyi",
+      "profile": "bad",
+      "user": "taras.stomin@bolt.eu",
+      "timestamp": "2026-12-06T11:50:46.893106"
+    },
     {
       "city": "Kharkiv",
       "profile": "good",
@@ -1982,12 +1988,6 @@
       "profile": "good",
       "user": "taras.stomin@bolt.eu",
       "timestamp": "2026-11-30T14:50:45.166856"
-    },
-    {
-      "city": "Ivano-Frankivsk",
-      "profile": "bad",
-      "user": "taras.stomin@bolt.eu",
-      "timestamp": "2026-11-30T14:50:24.762813"
     }
   ],
   "distances": {
