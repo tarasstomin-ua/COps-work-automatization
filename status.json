@@ -11,9 +11,9 @@
       "timestamp": "2026-12-07T10:23:30.204927"
     },
     "Odesa": {
-      "profile": "good",
+      "profile": "bad",
       "user": "taras.stomin@bolt.eu",
-      "timestamp": "2026-12-06T22:01:53.277869"
+      "timestamp": "2026-12-07T14:13:55.957911"
     },
     "Lviv": {
       "profile": "good",
@@ -187,8 +187,14 @@
     }
   },
   "team": [],
-  "last_updated": "2026-12-07T14:13:11.400830",
+  "last_updated": "2026-12-07T14:13:55.957911",
   "history": [
+    {
+      "city": "Odesa",
+      "profile": "bad",
+      "user": "taras.stomin@bolt.eu",
+      "timestamp": "2026-12-07T14:13:55.957911"
+    },
     {
       "city": "Khmelnytskyi",
       "profile": "good",
@@ -1982,12 +1988,6 @@
       "profile": "harsh",
       "user": "taras.stomin@bolt.eu",
       "timestamp": "2026-12-01T12:22:01.796391"
-    },
-    {
-      "city": "Ivano-Frankivsk",
-      "profile": "harsh",
-      "user": "nataliia.malakova@bolt.eu",
-      "timestamp": "2026-12-01T12:03:37.524861"
     }
   ],
   "distances": {
