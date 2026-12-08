@@ -91,9 +91,9 @@
       "timestamp": "2026-12-07T21:22:45.623167"
     },
     "Zhytomyr": {
-      "profile": "good",
-      "user": "taras.stomin@bolt.eu",
-      "timestamp": "2026-12-07T21:25:14.130593"
+      "profile": "bad",
+      "user": "anna.tiurina@bolt.eu",
+      "timestamp": "2026-12-08T12:03:14.243013"
     },
     "Mykolaiv": {
       "profile": "good",
@@ -187,8 +187,14 @@
     }
   },
   "team": [],
-  "last_updated": "2026-12-08T12:44:43.067658",
+  "last_updated": "2026-12-08T12:03:14.243013",
   "history": [
+    {
+      "city": "Zhytomyr",
+      "profile": "bad",
+      "user": "anna.tiurina@bolt.eu",
+      "timestamp": "2026-12-08T12:03:14.243013"
+    },
     {
       "city": "Lviv",
       "profile": "bad",
@@ -1982,12 +1988,6 @@
       "profile": "good",
       "user": "taras.stomin@bolt.eu",
       "timestamp": "2026-12-02T10:00:33.491952"
-    },
-    {
-      "city": "Irpin",
-      "profile": "good",
-      "user": "taras.stomin@bolt.eu",
-      "timestamp": "2026-12-02T10:00:26.106584"
     }
   ],
   "distances": {
