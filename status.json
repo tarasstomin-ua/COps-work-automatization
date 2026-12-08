@@ -16,9 +16,9 @@
       "timestamp": "2026-12-07T17:03:03.841982"
     },
     "Lviv": {
-      "profile": "good",
+      "profile": "bad",
       "user": "nataliia.malakova@bolt.eu",
-      "timestamp": "2026-12-07T18:59:54.455851"
+      "timestamp": "2026-12-08T12:44:43.067658"
     },
     "Kharkiv": {
       "profile": "harsh",
@@ -187,8 +187,14 @@
     }
   },
   "team": [],
-  "last_updated": "2026-12-08T11:38:09.423923",
+  "last_updated": "2026-12-08T12:44:43.067658",
   "history": [
+    {
+      "city": "Lviv",
+      "profile": "bad",
+      "user": "nataliia.malakova@bolt.eu",
+      "timestamp": "2026-12-08T12:44:43.067658"
+    },
     {
       "city": "Dnipro",
       "profile": "harsh",
@@ -1982,12 +1988,6 @@
       "profile": "good",
       "user": "taras.stomin@bolt.eu",
       "timestamp": "2026-12-02T10:00:26.106584"
-    },
-    {
-      "city": "Chernivtsi",
-      "profile": "good",
-      "user": "taras.stomin@bolt.eu",
-      "timestamp": "2026-12-02T10:00:20.228663"
     }
   ],
   "distances": {
