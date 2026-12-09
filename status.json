@@ -6,9 +6,9 @@
       "timestamp": "2026-12-09T10:30:18.707641"
     },
     "Dnipro": {
-      "profile": "bad",
+      "profile": "harsh",
       "user": "anna.tiurina@bolt.eu",
-      "timestamp": "2026-12-09T10:12:08.601439"
+      "timestamp": "2026-12-09T10:42:03.666925"
     },
     "Odesa": {
       "profile": "good",
@@ -187,8 +187,14 @@
     }
   },
   "team": [],
-  "last_updated": "2026-12-09T10:14:27.133871",
+  "last_updated": "2026-12-09T10:42:03.666925",
   "history": [
+    {
+      "city": "Dnipro",
+      "profile": "harsh",
+      "user": "anna.tiurina@bolt.eu",
+      "timestamp": "2026-12-09T10:42:03.666925"
+    },
     {
       "city": "Khmelnytskyi",
       "profile": "harsh",
@@ -1982,12 +1988,6 @@
       "profile": "harsh",
       "user": "nataliia.malakova@bolt.eu",
       "timestamp": "2026-12-02T17:26:32.949097"
-    },
-    {
-      "city": "Odesa",
-      "profile": "bad",
-      "user": "taras.stomin@bolt.eu",
-      "timestamp": "2026-12-02T16:48:20.063703"
     }
   ],
   "distances": {
