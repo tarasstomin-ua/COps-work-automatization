@@ -131,9 +131,9 @@
       "timestamp": "2026-12-04T13:54:40.319749"
     },
     "Kamianets-Podilskyi": {
-      "profile": "good",
+      "profile": "harsh",
       "user": "nataliia.malakova@bolt.eu",
-      "timestamp": "2026-11-14T00:29:45.638294"
+      "timestamp": "2026-12-11T11:52:35.481456"
     },
     "Pavlohrad": {
       "profile": "good",
@@ -187,8 +187,14 @@
     }
   },
   "team": [],
-  "last_updated": "2026-12-11T11:52:21.674696",
+  "last_updated": "2026-12-11T11:52:35.481456",
   "history": [
+    {
+      "city": "Kamianets-Podilskyi",
+      "profile": "harsh",
+      "user": "nataliia.malakova@bolt.eu",
+      "timestamp": "2026-12-11T11:52:35.481456"
+    },
     {
       "city": "Rivne",
       "profile": "harsh",
@@ -1982,12 +1988,6 @@
       "profile": "bad",
       "user": "nataliia.malakova@bolt.eu",
       "timestamp": "2026-12-04T12:44:43.412383"
-    },
-    {
-      "city": "Ternopil",
-      "profile": "bad",
-      "user": "nataliia.malakova@bolt.eu",
-      "timestamp": "2026-12-04T12:44:39.975760"
     }
   ],
   "distances": {
