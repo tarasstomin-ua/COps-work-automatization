@@ -31,9 +31,9 @@
       "timestamp": "2026-12-11T15:41:18.268393"
     },
     "Cherkasy": {
-      "profile": "bad",
+      "profile": "harsh",
       "user": "taras.stomin@bolt.eu",
-      "timestamp": "2026-12-11T16:52:37.411915"
+      "timestamp": "2026-12-11T18:41:48.181004"
     },
     "Kryvyi Rih": {
       "profile": "good",
@@ -187,8 +187,14 @@
     }
   },
   "team": [],
-  "last_updated": "2026-12-11T18:41:44.374792",
+  "last_updated": "2026-12-11T18:41:48.181004",
   "history": [
+    {
+      "city": "Cherkasy",
+      "profile": "harsh",
+      "user": "taras.stomin@bolt.eu",
+      "timestamp": "2026-12-11T18:41:48.181004"
+    },
     {
       "city": "Bila Tserkva",
       "profile": "harsh",
@@ -1982,12 +1988,6 @@
       "profile": "harsh",
       "user": "taras.stomin@bolt.eu",
       "timestamp": "2026-12-04T17:26:04.068930"
-    },
-    {
-      "city": "Kharkiv",
-      "profile": "bad",
-      "user": "taras.stomin@bolt.eu",
-      "timestamp": "2026-12-04T17:25:42.401479"
     }
   ],
   "distances": {
