@@ -72,8 +72,8 @@
     },
     "Khmelnytskyi": {
       "profile": "harsh",
-      "user": "taras.stomin@bolt.eu",
-      "timestamp": "2026-12-12T10:55:14.838272"
+      "user": "anna.tiurina@bolt.eu",
+      "timestamp": "2026-12-12T11:13:04.194022"
     },
     "Rivne": {
       "profile": "good",
@@ -187,8 +187,14 @@
     }
   },
   "team": [],
-  "last_updated": "2026-12-12T11:12:15.037041",
+  "last_updated": "2026-12-12T11:13:04.194022",
   "history": [
+    {
+      "city": "Khmelnytskyi",
+      "profile": "harsh",
+      "user": "anna.tiurina@bolt.eu",
+      "timestamp": "2026-12-12T11:13:04.194022"
+    },
     {
       "city": "Boryspil",
       "profile": "harsh",
@@ -1982,12 +1988,6 @@
       "profile": "harsh",
       "user": "anna.tiurina@bolt.eu",
       "timestamp": "2026-12-06T12:56:15.968601"
-    },
-    {
-      "city": "Odesa",
-      "profile": "harsh",
-      "user": "anna.tiurina@bolt.eu",
-      "timestamp": "2026-12-06T12:04:17.285711"
     }
   ],
   "distances": {
