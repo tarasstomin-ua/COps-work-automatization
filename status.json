@@ -41,9 +41,9 @@
       "timestamp": "2026-12-12T18:37:03.710143"
     },
     "Poltava": {
-      "profile": "harsh",
+      "profile": "bad",
       "user": "taras.stomin@bolt.eu",
-      "timestamp": "2026-12-12T13:43:51.844299"
+      "timestamp": "2026-12-12T20:52:17.298433"
     },
     "Ivano-Frankivsk": {
       "profile": "harsh",
@@ -187,8 +187,14 @@
     }
   },
   "team": [],
-  "last_updated": "2026-12-12T20:51:52.890929",
+  "last_updated": "2026-12-12T20:52:17.298433",
   "history": [
+    {
+      "city": "Poltava",
+      "profile": "bad",
+      "user": "taras.stomin@bolt.eu",
+      "timestamp": "2026-12-12T20:52:17.298433"
+    },
     {
       "city": "Odesa",
       "profile": "good",
@@ -1982,12 +1988,6 @@
       "profile": "harsh",
       "user": "taras.stomin@bolt.eu",
       "timestamp": "2026-12-07T12:55:52.265269"
-    },
-    {
-      "city": "Poltava",
-      "profile": "harsh",
-      "user": "taras.stomin@bolt.eu",
-      "timestamp": "2026-12-07T12:55:30.486321"
     }
   ],
   "distances": {
