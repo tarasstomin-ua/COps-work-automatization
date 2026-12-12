@@ -151,9 +151,9 @@
       "timestamp": "2026-12-04T19:19:59.445632"
     },
     "Boryspil": {
-      "profile": "harsh",
+      "profile": "bad",
       "user": "taras.stomin@bolt.eu",
-      "timestamp": "2026-12-12T10:20:39.397274"
+      "timestamp": "2026-12-12T11:38:26.484328"
     },
     "Vyshhorod": {
       "profile": "good",
@@ -187,8 +187,14 @@
     }
   },
   "team": [],
-  "last_updated": "2026-12-12T10:55:18.590468",
+  "last_updated": "2026-12-12T11:38:26.484328",
   "history": [
+    {
+      "city": "Boryspil",
+      "profile": "bad",
+      "user": "taras.stomin@bolt.eu",
+      "timestamp": "2026-12-12T11:38:26.484328"
+    },
     {
       "city": "Kropyvnytskyi",
       "profile": "bad",
@@ -1982,12 +1988,6 @@
       "profile": "bad",
       "user": "taras.stomin@bolt.eu",
       "timestamp": "2026-12-06T11:50:06.863609"
-    },
-    {
-      "city": "Irpin",
-      "profile": "harsh",
-      "user": "taras.stomin@bolt.eu",
-      "timestamp": "2026-12-06T11:49:53.422472"
     }
   ],
   "distances": {
