@@ -66,9 +66,9 @@
       "timestamp": "2026-12-12T11:40:58.815015"
     },
     "Bila Tserkva": {
-      "profile": "bad",
+      "profile": "harsh",
       "user": "taras.stomin@bolt.eu",
-      "timestamp": "2026-12-12T12:05:12.110188"
+      "timestamp": "2026-12-12T13:38:44.275583"
     },
     "Khmelnytskyi": {
       "profile": "harsh",
@@ -187,8 +187,14 @@
     }
   },
   "team": [],
-  "last_updated": "2026-12-12T11:13:53.399615",
+  "last_updated": "2026-12-12T13:38:44.275583",
   "history": [
+    {
+      "city": "Bila Tserkva",
+      "profile": "harsh",
+      "user": "taras.stomin@bolt.eu",
+      "timestamp": "2026-12-12T13:38:44.275583"
+    },
     {
       "city": "Mukachevo",
       "profile": "harsh",
@@ -1982,12 +1988,6 @@
       "profile": "harsh",
       "user": "anna.tiurina@bolt.eu",
       "timestamp": "2026-12-06T12:59:40.651740"
-    },
-    {
-      "city": "Dnipro",
-      "profile": "bad",
-      "user": "anna.tiurina@bolt.eu",
-      "timestamp": "2026-12-06T12:59:28.785420"
     }
   ],
   "distances": {
