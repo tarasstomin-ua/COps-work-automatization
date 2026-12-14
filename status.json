@@ -43,7 +43,7 @@
     "Poltava": {
       "profile": "harsh",
       "user": "anna.tiurina@bolt.eu",
-      "timestamp": "2026-12-14T11:33:46.648211"
+      "timestamp": "2026-12-14T11:52:15.335204"
     },
     "Ivano-Frankivsk": {
       "profile": "harsh",
@@ -187,8 +187,14 @@
     }
   },
   "team": [],
-  "last_updated": "2026-12-14T11:52:11.957007",
+  "last_updated": "2026-12-14T11:52:15.335204",
   "history": [
+    {
+      "city": "Poltava",
+      "profile": "harsh",
+      "user": "anna.tiurina@bolt.eu",
+      "timestamp": "2026-12-14T11:52:15.335204"
+    },
     {
       "city": "Sumy",
       "profile": "harsh",
@@ -1982,12 +1988,6 @@
       "profile": "harsh",
       "user": "anna.tiurina@bolt.eu",
       "timestamp": "2026-12-08T12:03:19.799090"
-    },
-    {
-      "city": "Zhytomyr",
-      "profile": "bad",
-      "user": "anna.tiurina@bolt.eu",
-      "timestamp": "2026-12-08T12:03:14.243013"
     }
   ],
   "distances": {
