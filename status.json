@@ -108,7 +108,7 @@
     "Sumy": {
       "profile": "harsh",
       "user": "anna.tiurina@bolt.eu",
-      "timestamp": "2026-12-14T11:34:46.899409"
+      "timestamp": "2026-12-14T11:52:11.957007"
     },
     "Ternopil": {
       "profile": "good",
@@ -187,8 +187,14 @@
     }
   },
   "team": [],
-  "last_updated": "2026-12-14T11:51:55.575202",
+  "last_updated": "2026-12-14T11:52:11.957007",
   "history": [
+    {
+      "city": "Sumy",
+      "profile": "harsh",
+      "user": "anna.tiurina@bolt.eu",
+      "timestamp": "2026-12-14T11:52:11.957007"
+    },
     {
       "city": "Pavlohrad",
       "profile": "harsh",
@@ -1982,12 +1988,6 @@
       "profile": "bad",
       "user": "anna.tiurina@bolt.eu",
       "timestamp": "2026-12-08T12:03:14.243013"
-    },
-    {
-      "city": "Lviv",
-      "profile": "bad",
-      "user": "nataliia.malakova@bolt.eu",
-      "timestamp": "2026-12-08T12:44:43.067658"
     }
   ],
   "distances": {
