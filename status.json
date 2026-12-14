@@ -26,9 +26,9 @@
       "timestamp": "2026-12-14T13:31:01.439823"
     },
     "Vinnytsia": {
-      "profile": "bad",
+      "profile": "good",
       "user": "taras.stomin@bolt.eu",
-      "timestamp": "2026-12-14T10:29:31.682934"
+      "timestamp": "2026-12-14T13:34:49.724032"
     },
     "Cherkasy": {
       "profile": "harsh",
@@ -187,8 +187,14 @@
     }
   },
   "team": [],
-  "last_updated": "2026-12-14T13:34:25.547766",
+  "last_updated": "2026-12-14T13:34:49.724032",
   "history": [
+    {
+      "city": "Vinnytsia",
+      "profile": "good",
+      "user": "taras.stomin@bolt.eu",
+      "timestamp": "2026-12-14T13:34:49.724032"
+    },
     {
       "city": "Rivne",
       "profile": "harsh",
@@ -1982,12 +1988,6 @@
       "profile": "good",
       "user": "taras.stomin@bolt.eu",
       "timestamp": "2026-12-08T17:10:01.178369"
-    },
-    {
-      "city": "Khmelnytskyi",
-      "profile": "good",
-      "user": "taras.stomin@bolt.eu",
-      "timestamp": "2026-12-08T17:09:29.352372"
     }
   ],
   "distances": {
