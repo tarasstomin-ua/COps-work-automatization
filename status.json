@@ -101,9 +101,9 @@
       "timestamp": "2026-12-12T10:24:41.221358"
     },
     "Chernihiv": {
-      "profile": "harsh",
+      "profile": "bad",
       "user": "anna.tiurina@bolt.eu",
-      "timestamp": "2026-12-20T11:20:02.372919"
+      "timestamp": "2026-12-20T11:30:36.603718"
     },
     "Sumy": {
       "profile": "good",
@@ -187,8 +187,14 @@
     }
   },
   "team": [],
-  "last_updated": "2026-12-20T11:30:33.639771",
+  "last_updated": "2026-12-20T11:30:36.603718",
   "history": [
+    {
+      "city": "Chernihiv",
+      "profile": "bad",
+      "user": "anna.tiurina@bolt.eu",
+      "timestamp": "2026-12-20T11:30:36.603718"
+    },
     {
       "city": "Chernivtsi",
       "profile": "bad",
@@ -1982,12 +1988,6 @@
       "profile": "good",
       "user": "taras.stomin@bolt.eu",
       "timestamp": "2026-12-12T10:23:43.894889"
-    },
-    {
-      "city": "Vinnytsia",
-      "profile": "harsh",
-      "user": "taras.stomin@bolt.eu",
-      "timestamp": "2026-12-12T10:23:19.384978"
     }
   ],
   "distances": {
