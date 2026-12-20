@@ -81,9 +81,9 @@
       "timestamp": "2026-12-14T16:12:28.852696"
     },
     "Uzhhorod": {
-      "profile": "harsh",
+      "profile": "good",
       "user": "taras.stomin@bolt.eu",
-      "timestamp": "2026-12-20T13:10:44.686321"
+      "timestamp": "2026-12-20T17:48:59.945315"
     },
     "Brovary": {
       "profile": "harsh",
@@ -187,8 +187,14 @@
     }
   },
   "team": [],
-  "last_updated": "2026-12-20T17:48:56.081335",
+  "last_updated": "2026-12-20T17:48:59.945315",
   "history": [
+    {
+      "city": "Uzhhorod",
+      "profile": "good",
+      "user": "taras.stomin@bolt.eu",
+      "timestamp": "2026-12-20T17:48:59.945315"
+    },
     {
       "city": "Irpin",
       "profile": "good",
@@ -1982,12 +1988,6 @@
       "profile": "harsh",
       "user": "taras.stomin@bolt.eu",
       "timestamp": "2026-12-12T12:05:49.505340"
-    },
-    {
-      "city": "Bila Tserkva",
-      "profile": "bad",
-      "user": "taras.stomin@bolt.eu",
-      "timestamp": "2026-12-12T12:05:12.110188"
     }
   ],
   "distances": {
