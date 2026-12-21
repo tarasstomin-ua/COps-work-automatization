@@ -86,9 +86,9 @@
       "timestamp": "2026-12-20T17:48:59.945315"
     },
     "Brovary": {
-      "profile": "harsh",
+      "profile": "good",
       "user": "taras.stomin@bolt.eu",
-      "timestamp": "2026-12-20T17:45:22.940633"
+      "timestamp": "2026-12-21T10:23:46.656703"
     },
     "Zhytomyr": {
       "profile": "good",
@@ -187,8 +187,14 @@
     }
   },
   "team": [],
-  "last_updated": "2026-12-21T10:23:42.520043",
+  "last_updated": "2026-12-21T10:23:46.656703",
   "history": [
+    {
+      "city": "Brovary",
+      "profile": "good",
+      "user": "taras.stomin@bolt.eu",
+      "timestamp": "2026-12-21T10:23:46.656703"
+    },
     {
       "city": "Khmelnytskyi",
       "profile": "good",
@@ -1982,12 +1988,6 @@
       "profile": "harsh",
       "user": "anna.tiurina@bolt.eu",
       "timestamp": "2026-12-12T11:12:15.037041"
-    },
-    {
-      "city": "Brovary",
-      "profile": "harsh",
-      "user": "anna.tiurina@bolt.eu",
-      "timestamp": "2026-12-12T11:12:11.915686"
     }
   ],
   "distances": {
