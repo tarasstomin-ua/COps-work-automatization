@@ -26,9 +26,9 @@
       "timestamp": "2026-12-23T10:37:37.617886"
     },
     "Vinnytsia": {
-      "profile": "harsh",
+      "profile": "good",
       "user": "nataliia.malakova@bolt.eu",
-      "timestamp": "2026-12-23T10:38:02.780983"
+      "timestamp": "2026-12-23T11:17:36.027685"
     },
     "Cherkasy": {
       "profile": "good",
@@ -187,8 +187,14 @@
     }
   },
   "team": [],
-  "last_updated": "2026-12-23T11:17:23.250974",
+  "last_updated": "2026-12-23T11:17:36.027685",
   "history": [
+    {
+      "city": "Vinnytsia",
+      "profile": "good",
+      "user": "nataliia.malakova@bolt.eu",
+      "timestamp": "2026-12-23T11:17:36.027685"
+    },
     {
       "city": "Ivano-Frankivsk",
       "profile": "good",
@@ -1982,12 +1988,6 @@
       "profile": "good",
       "user": "taras.stomin@bolt.eu",
       "timestamp": "2026-12-13T14:17:39.701409"
-    },
-    {
-      "city": "Vinnytsia",
-      "profile": "good",
-      "user": "taras.stomin@bolt.eu",
-      "timestamp": "2026-12-13T13:22:14.999252"
     }
   ],
   "distances": {
