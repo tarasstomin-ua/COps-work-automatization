@@ -6,9 +6,9 @@
       "timestamp": "2026-12-24T11:23:05.234088"
     },
     "Dnipro": {
-      "profile": "good",
+      "profile": "bad",
       "user": "nataliia.malakova@bolt.eu",
-      "timestamp": "2026-12-24T11:34:19.010173"
+      "timestamp": "2026-12-24T12:24:29.793498"
     },
     "Odesa": {
       "profile": "good",
@@ -187,8 +187,14 @@
     }
   },
   "team": [],
-  "last_updated": "2026-12-24T12:21:19.655252",
+  "last_updated": "2026-12-24T12:24:29.793498",
   "history": [
+    {
+      "city": "Dnipro",
+      "profile": "bad",
+      "user": "nataliia.malakova@bolt.eu",
+      "timestamp": "2026-12-24T12:24:29.793498"
+    },
     {
       "city": "Vinnytsia",
       "profile": "harsh",
@@ -1982,12 +1988,6 @@
       "profile": "good",
       "user": "nataliia.malakova@bolt.eu",
       "timestamp": "2026-12-14T16:42:19.895521"
-    },
-    {
-      "city": "Rivne",
-      "profile": "good",
-      "user": "nataliia.malakova@bolt.eu",
-      "timestamp": "2026-12-14T16:12:28.852696"
     }
   ],
   "distances": {
