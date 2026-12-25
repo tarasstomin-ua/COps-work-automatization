@@ -136,9 +136,9 @@
       "timestamp": "2026-12-11T15:42:33.073414"
     },
     "Pavlohrad": {
-      "profile": "harsh",
-      "user": "anna.tiurina@bolt.eu",
-      "timestamp": "2026-12-24T11:16:25.486114"
+      "profile": "good",
+      "user": "taras.stomin@bolt.eu",
+      "timestamp": "2026-12-25T11:10:46.295096"
     },
     "Kamianske": {
       "profile": "good",
@@ -187,8 +187,14 @@
     }
   },
   "team": [],
-  "last_updated": "2026-12-24T18:40:22.403905",
+  "last_updated": "2026-12-25T11:10:46.295096",
   "history": [
+    {
+      "city": "Pavlohrad",
+      "profile": "good",
+      "user": "taras.stomin@bolt.eu",
+      "timestamp": "2026-12-25T11:10:46.295096"
+    },
     {
       "city": "Kyiv",
       "profile": "good",
@@ -1982,12 +1988,6 @@
       "profile": "good",
       "user": "taras.stomin@bolt.eu",
       "timestamp": "2026-12-15T10:17:03.161830"
-    },
-    {
-      "city": "Kharkiv",
-      "profile": "good",
-      "user": "taras.stomin@bolt.eu",
-      "timestamp": "2026-12-15T10:16:41.792269"
     }
   ],
   "distances": {
