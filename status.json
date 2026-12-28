@@ -63,7 +63,7 @@
     "Zaporizhia": {
       "profile": "good",
       "user": "taras.stomin@bolt.eu",
-      "timestamp": "2026-12-28T19:59:26.427183"
+      "timestamp": "2026-12-28T19:59:42.306109"
     },
     "Bila Tserkva": {
       "profile": "good",
@@ -187,8 +187,14 @@
     }
   },
   "team": [],
-  "last_updated": "2026-12-28T19:59:26.427183",
+  "last_updated": "2026-12-28T19:59:42.306109",
   "history": [
+    {
+      "city": "Zaporizhia",
+      "profile": "good",
+      "user": "taras.stomin@bolt.eu",
+      "timestamp": "2026-12-28T19:59:42.306109"
+    },
     {
       "city": "Zaporizhia",
       "profile": "good",
@@ -1982,12 +1988,6 @@
       "profile": "harsh",
       "user": "taras.stomin@bolt.eu",
       "timestamp": "2026-12-18T16:17:59.495662"
-    },
-    {
-      "city": "Ternopil",
-      "profile": "harsh",
-      "user": "taras.stomin@bolt.eu",
-      "timestamp": "2026-12-18T16:17:47.501745"
     }
   ],
   "distances": {
