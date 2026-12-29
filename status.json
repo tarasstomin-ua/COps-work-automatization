@@ -187,8 +187,14 @@
     }
   },
   "team": [],
-  "last_updated": "2026-12-29T12:42:44.196865",
+  "last_updated": "2026-12-29T12:43:18.557704",
   "history": [
+    {
+      "city": "Odesa",
+      "action": "distance:air_alarm",
+      "user": "anna.tiurina@bolt.eu",
+      "timestamp": "2026-12-29T12:43:18.557704"
+    },
     {
       "city": "Odesa",
       "profile": "bad",
@@ -1982,12 +1988,6 @@
       "profile": "harsh",
       "user": "taras.stomin@bolt.eu",
       "timestamp": "2026-12-19T17:56:27.898429"
-    },
-    {
-      "city": "Kropyvnytskyi",
-      "profile": "harsh",
-      "user": "taras.stomin@bolt.eu",
-      "timestamp": "2026-12-19T17:55:57.912755"
     }
   ],
   "distances": {
@@ -2017,9 +2017,9 @@
       "timestamp": "2026-12-01T11:50:37.843981"
     },
     "Odesa": {
-      "mode": "regular",
+      "mode": "air_alarm",
       "user": "anna.tiurina@bolt.eu",
-      "timestamp": "2026-09-28T11:22:06.861438"
+      "timestamp": "2026-12-29T12:43:18.557704"
     },
     "Zaporizhia": {
       "mode": "air_alarm",
