@@ -56,9 +56,9 @@
       "timestamp": "2026-12-29T15:54:38.651604"
     },
     "Irpin": {
-      "profile": "harsh",
+      "profile": "good",
       "user": "taras.stomin@bolt.eu",
-      "timestamp": "2026-12-29T18:53:18.965572"
+      "timestamp": "2026-12-30T12:36:04.851079"
     },
     "Zaporizhia": {
       "profile": "good",
@@ -187,8 +187,14 @@
     }
   },
   "team": [],
-  "last_updated": "2026-12-29T19:25:32.698893",
+  "last_updated": "2026-12-30T12:36:04.851079",
   "history": [
+    {
+      "city": "Irpin",
+      "profile": "good",
+      "user": "taras.stomin@bolt.eu",
+      "timestamp": "2026-12-30T12:36:04.851079"
+    },
     {
       "city": "Oleksandriia",
       "profile": "harsh",
@@ -1982,12 +1988,6 @@
       "profile": "bad",
       "user": "anna.tiurina@bolt.eu",
       "timestamp": "2026-12-20T11:30:33.639771"
-    },
-    {
-      "city": "Cherkasy",
-      "profile": "harsh",
-      "user": "anna.tiurina@bolt.eu",
-      "timestamp": "2026-12-20T11:20:05.889923"
     }
   ],
   "distances": {
