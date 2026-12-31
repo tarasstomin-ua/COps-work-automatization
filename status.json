@@ -96,9 +96,9 @@
       "timestamp": "2026-12-30T19:59:11.649189"
     },
     "Mykolaiv": {
-      "profile": "bad",
+      "profile": "harsh",
       "user": "taras.stomin@bolt.eu",
-      "timestamp": "2026-12-31T17:17:00.373177"
+      "timestamp": "2026-12-31T18:53:36.153577"
     },
     "Chernihiv": {
       "profile": "good",
@@ -187,8 +187,14 @@
     }
   },
   "team": [],
-  "last_updated": "2026-12-31T18:53:20.254151",
+  "last_updated": "2026-12-31T18:53:36.153577",
   "history": [
+    {
+      "city": "Mykolaiv",
+      "profile": "harsh",
+      "user": "taras.stomin@bolt.eu",
+      "timestamp": "2026-12-31T18:53:36.153577"
+    },
     {
       "city": "Lutsk",
       "profile": "harsh",
@@ -1982,12 +1988,6 @@
       "profile": "bad",
       "user": "nataliia.malakova@bolt.eu",
       "timestamp": "2026-12-23T13:20:32.115030"
-    },
-    {
-      "city": "Vinnytsia",
-      "profile": "harsh",
-      "user": "anna.tiurina@bolt.eu",
-      "timestamp": "2026-12-23T11:43:45.095005"
     }
   ],
   "distances": {
