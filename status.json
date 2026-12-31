@@ -21,9 +21,9 @@
       "timestamp": "2026-12-28T17:26:58.694532"
     },
     "Kharkiv": {
-      "profile": "harsh",
+      "profile": "good",
       "user": "taras.stomin@bolt.eu",
-      "timestamp": "2026-12-29T19:24:18.168312"
+      "timestamp": "2026-12-31T10:12:18.904587"
     },
     "Vinnytsia": {
       "profile": "good",
@@ -187,8 +187,14 @@
     }
   },
   "team": [],
-  "last_updated": "2026-12-31T10:12:15.722708",
+  "last_updated": "2026-12-31T10:12:18.904587",
   "history": [
+    {
+      "city": "Kharkiv",
+      "profile": "good",
+      "user": "taras.stomin@bolt.eu",
+      "timestamp": "2026-12-31T10:12:18.904587"
+    },
     {
       "city": "Dnipro",
       "profile": "good",
@@ -1982,12 +1988,6 @@
       "profile": "harsh",
       "user": "taras.stomin@bolt.eu",
       "timestamp": "2026-12-22T10:50:31.987810"
-    },
-    {
-      "city": "Cherkasy",
-      "profile": "harsh",
-      "user": "taras.stomin@bolt.eu",
-      "timestamp": "2026-12-22T10:50:10.516383"
     }
   ],
   "distances": {
