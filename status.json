@@ -76,9 +76,9 @@
       "timestamp": "2026-12-31T17:16:11.000759"
     },
     "Rivne": {
-      "profile": "good",
-      "user": "nataliia.malakova@bolt.eu",
-      "timestamp": "2026-12-14T16:12:28.852696"
+      "profile": "bad",
+      "user": "taras.stomin@bolt.eu",
+      "timestamp": "2026-12-31T18:54:07.672046"
     },
     "Uzhhorod": {
       "profile": "good",
@@ -187,8 +187,14 @@
     }
   },
   "team": [],
-  "last_updated": "2026-12-31T18:53:53.815628",
+  "last_updated": "2026-12-31T18:54:07.672046",
   "history": [
+    {
+      "city": "Rivne",
+      "profile": "bad",
+      "user": "taras.stomin@bolt.eu",
+      "timestamp": "2026-12-31T18:54:07.672046"
+    },
     {
       "city": "Ternopil",
       "profile": "good",
@@ -1982,12 +1988,6 @@
       "profile": "good",
       "user": "anna.tiurina@bolt.eu",
       "timestamp": "2026-12-23T12:23:33.895480"
-    },
-    {
-      "city": "Ivano-Frankivsk",
-      "profile": "good",
-      "user": "nataliia.malakova@bolt.eu",
-      "timestamp": "2026-12-23T13:20:52.483622"
     }
   ],
   "distances": {
