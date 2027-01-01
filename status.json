@@ -106,9 +106,9 @@
       "timestamp": "2027-01-01T13:21:12.630832"
     },
     "Sumy": {
-      "profile": "good",
+      "profile": "harsh",
       "user": "taras.stomin@bolt.eu",
-      "timestamp": "2027-01-01T11:50:53.212832"
+      "timestamp": "2027-01-01T14:06:49.899943"
     },
     "Ternopil": {
       "profile": "good",
@@ -187,8 +187,14 @@
     }
   },
   "team": [],
-  "last_updated": "2027-01-01T14:05:06.674733",
+  "last_updated": "2027-01-01T14:06:49.899943",
   "history": [
+    {
+      "city": "Sumy",
+      "profile": "harsh",
+      "user": "taras.stomin@bolt.eu",
+      "timestamp": "2027-01-01T14:06:49.899943"
+    },
     {
       "city": "Khmelnytskyi",
       "profile": "harsh",
@@ -1982,12 +1988,6 @@
       "profile": "good",
       "user": "nataliia.malakova@bolt.eu",
       "timestamp": "2026-12-24T11:23:05.234088"
-    },
-    {
-      "city": "Odesa",
-      "profile": "bad",
-      "user": "nataliia.malakova@bolt.eu",
-      "timestamp": "2026-12-24T11:19:45.231114"
     }
   ],
   "distances": {
